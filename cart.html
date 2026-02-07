@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitrina Joias | Carrinho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="nav-top">
+          <a class="logo" href="index.html">Vitrina Joias</a>
+          <div class="search">
+            <input type="search" placeholder="Buscar joias pelo nome" />
+          </div>
+          <a class="cart" href="cart.html" aria-label="Carrinho">
+            <span>🛍️</span>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html#categorias">Anéis <span class="nav-icon">◆</span></a>
+          <a href="index.html#categorias">Colares <span class="nav-icon">◆</span></a>
+          <a href="index.html#categorias">Brincos <span class="nav-icon">◆</span></a>
+          <a href="index.html#categorias">Pulseiras <span class="nav-icon">◆</span></a>
+          <a href="about.html">Sobre <span class="nav-icon">◆</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="section-title">Seu carrinho</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cart-page">
+          <div class="cart-items" id="cart-items"></div>
+          <aside class="cart-summary">
+            <h2>Resumo</h2>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="subtotal">R$ 0</span>
+            </div>
+            <div class="summary-row">
+              <span>Frete estimado</span>
+              <span id="shipping">R$ 0</span>
+            </div>
+            <div class="summary-row">
+              <strong>Total</strong>
+              <strong id="total">R$ 0</strong>
+            </div>
+            <button class="btn">Finalizar compra</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Institucional</h4>
+          <a href="about.html">Sobre a marca</a>
+          <a href="#">Política de privacidade</a>
+          <a href="#">Atendimento premium</a>
+        </div>
+        <div>
+          <h4>Coleções</h4>
+          <a href="#">Edições limitadas</a>
+          <a href="#">Presentes exclusivos</a>
+          <a href="#">Curadoria da semana</a>
+        </div>
+        <div>
+          <h4>Redes sociais</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+  </body>
+</html>

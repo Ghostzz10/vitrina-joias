@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitrina Joias | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="nav-top">
+          <a class="logo" href="index.html">Vitrina Joias</a>
+          <div class="search">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Buscar joias pelo nome"
+              aria-label="Buscar"
+            />
+          </div>
+          <a class="cart" href="cart.html" aria-label="Carrinho">
+            <span>🛍️</span>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </div>
+        <nav class="nav-links">
+          <a href="#" data-category="Aneis">
+            Anéis <span class="nav-icon">◆</span>
+          </a>
+          <a href="#" data-category="Colares">
+            Colares <span class="nav-icon">◆</span>
+          </a>
+          <a href="#" data-category="Brincos">
+            Brincos <span class="nav-icon">◆</span>
+          </a>
+          <a href="#" data-category="Pulseiras">
+            Pulseiras <span class="nav-icon">◆</span>
+          </a>
+          <a href="about.html">
+            Sobre <span class="nav-icon">◆</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <h1>Joias que traduzem elegância em cada detalhe.</h1>
+            <p>
+              A Vitrina Joias reúne peças autorais com acabamento primoroso, pensadas
+              para iluminar o cotidiano com sofisticação e sutileza.
+            </p>
+            <a class="btn" href="#destaques">Ver coleção</a>
+          </div>
+          <img src="assets/img/product-2.svg" alt="Coleção Vitrina Joias" />
+        </div>
+      </section>
+
+      <section class="section" id="categorias">
+        <div class="container">
+          <h2 class="section-title">Categorias</h2>
+          <div class="category-grid">
+            <div class="category-card" data-category="Aneis">
+              <span>Anéis <span class="nav-icon">◆</span></span>
+            </div>
+            <div class="category-card" data-category="Colares">
+              <span>Colares <span class="nav-icon">◆</span></span>
+            </div>
+            <div class="category-card" data-category="Brincos">
+              <span>Brincos <span class="nav-icon">◆</span></span>
+            </div>
+            <div class="category-card" data-category="Pulseiras">
+              <span>Pulseiras <span class="nav-icon">◆</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="destaques">
+        <div class="container">
+          <h2 class="section-title">Destaques</h2>
+          <div class="product-grid" id="highlights-grid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Coleção da Semana</h2>
+          <div class="collection-grid" id="week-grid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Benefícios Vitrina</h2>
+          <div class="benefits">
+            <div class="benefit-card">
+              <h3>Frete seguro</h3>
+              <p>Entrega monitorada com embalagem premium e seguro completo.</p>
+            </div>
+            <div class="benefit-card">
+              <h3>Troca facilitada</h3>
+              <p>Processo simples e acolhedor para você comprar com tranquilidade.</p>
+            </div>
+            <div class="benefit-card">
+              <h3>Garantia de qualidade</h3>
+              <p>Peças certificadas com cuidado artesanal e acabamento impecável.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Institucional</h4>
+          <a href="about.html">Sobre a marca</a>
+          <a href="#">Política de privacidade</a>
+          <a href="#">Atendimento premium</a>
+        </div>
+        <div>
+          <h4>Coleções</h4>
+          <a href="#">Edições limitadas</a>
+          <a href="#">Presentes exclusivos</a>
+          <a href="#">Curadoria da semana</a>
+        </div>
+        <div>
+          <h4>Redes sociais</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data/products.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
