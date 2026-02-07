@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitrina Joias | Produto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="nav-top">
+          <a class="logo" href="index.html">Vitrina Joias</a>
+          <div class="search">
+            <input type="search" placeholder="Buscar joias pelo nome" />
+          </div>
+          <a class="cart" href="cart.html" aria-label="Carrinho">
+            <span>🛍️</span>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html#categorias">Anéis <span class="nav-icon">◆</span></a>
+          <a href="index.html#categorias">Colares <span class="nav-icon">◆</span></a>
+          <a href="index.html#categorias">Brincos <span class="nav-icon">◆</span></a>
+          <a href="index.html#categorias">Pulseiras <span class="nav-icon">◆</span></a>
+          <a href="about.html">Sobre <span class="nav-icon">◆</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="section-title">Detalhes do produto</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container product-page">
+          <div class="product-gallery">
+            <div class="gallery-main">
+              <img id="product-image" src="assets/img/product-1.svg" alt="Joia" />
+            </div>
+            <div class="gallery-thumbs">
+              <div class="gallery-thumb">
+                <img src="assets/img/product-2.svg" alt="Detalhe" />
+              </div>
+              <div class="gallery-thumb">
+                <img src="assets/img/product-3.svg" alt="Detalhe" />
+              </div>
+              <div class="gallery-thumb">
+                <img src="assets/img/product-4.svg" alt="Detalhe" />
+              </div>
+            </div>
+          </div>
+          <div class="product-details">
+            <h2 id="product-name">Anel Aurora</h2>
+            <p class="price" id="product-price">R$ 890</p>
+            <p id="product-description">
+              Uma joia delicada com linhas orgânicas e brilho sutil para ocasiões
+              especiais e momentos cotidianos.
+            </p>
+            <p><strong>Material:</strong> <span id="product-material">Ouro 18k</span></p>
+            <div>
+              <p><strong>Tamanho:</strong></p>
+              <div class="size-options">
+                <button type="button">14</button>
+                <button type="button">16</button>
+                <button type="button">18</button>
+                <button type="button">20</button>
+              </div>
+            </div>
+            <button class="btn" id="add-to-cart">Adicionar ao carrinho</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Você também pode gostar</h2>
+          <div class="product-grid" id="related-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Institucional</h4>
+          <a href="about.html">Sobre a marca</a>
+          <a href="#">Política de privacidade</a>
+          <a href="#">Atendimento premium</a>
+        </div>
+        <div>
+          <h4>Coleções</h4>
+          <a href="#">Edições limitadas</a>
+          <a href="#">Presentes exclusivos</a>
+          <a href="#">Curadoria da semana</a>
+        </div>
+        <div>
+          <h4>Redes sociais</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data/products.js"></script>
+    <script src="assets/js/product.js"></script>
+  </body>
+</html>
